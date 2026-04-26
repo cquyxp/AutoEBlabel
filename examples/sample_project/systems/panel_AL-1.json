@@ -1,0 +1,39 @@
+{
+  "id": "AL-1",
+  "type": "panel",
+  "incomer": {
+    "rating": 100
+  },
+  "children": [
+    {
+      "id": "C1",
+      "type": "circuit",
+      "design_load_kw": 5.0,
+      "category": "lighting",
+      "phase": "L1",
+      "description": "一层照明"
+    },
+    {
+      "id": "C2",
+      "type": "circuit",
+      "design_load_kw": 8.0,
+      "category": "socket",
+      "phase": "L2",
+      "description": "一层插座"
+    },
+    {
+      "id": "C3",
+      "type": "circuit",
+      "design_load_kw": 15.0,
+      "category": "power",
+      "phase": "L3",
+      "description": "空调机组"
+    }
+  ],
+  "_calculated": {
+    "incomer_breaker": "C50",
+    "incomer_cable": "YJV-5×50",
+    "total_load_kw": 22.3,
+    "incomer_current_a": 37.65
+  }
+}

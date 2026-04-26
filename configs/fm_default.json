@@ -1,0 +1,56 @@
+{
+  "panel_block": "PANEL_STANDARD",
+  "panel_width": 200,
+  "panel_height": 100,
+  "panel_description": "配电箱/柜",
+  "panel_insertion_point": [0, 0],
+
+  "circuit_block": "CIRCUIT_STANDARD",
+  "circuit_width": 80,
+  "circuit_height": 40,
+  "circuit_description": "回路（断路器+电缆）",
+  "circuit_insertion_point": [0, 0],
+
+  "reference_block": "REFERENCE_STANDARD",
+  "reference_width": 100,
+  "reference_height": 60,
+  "reference_description": "引用其他配电箱",
+  "reference_insertion_point": [0, 0],
+
+  "fallback_block": "BLK_ERROR",
+  "fallback_width": 50,
+  "fallback_height": 50,
+  "fallback_description": "错误占位符",
+  "fallback_insertion_point": [0, 0],
+
+  "block_mapping": {
+    "lighting_mcb": "BLK_MCB_1P",
+    "socket_rcbo": "BLK_RCBO_1P",
+    "power_mccb": "BLK_MCCB_3P",
+    "meter": "BLK_METER",
+    "spd": "BLK_SPD"
+  },
+
+  "component_defaults": {
+    "BLK_MCB_1P": {"width": 300, "height": 180, "description": "照明/插座单极断路器"},
+    "BLK_RCBO_1P": {"width": 360, "height": 180, "description": "漏电保护开关"},
+    "BLK_MCCB_3P": {"width": 450, "height": 220, "description": "塑壳断路器"},
+    "BLK_METER": {"width": 320, "height": 200, "description": "电表"},
+    "BLK_SPD": {"width": 280, "height": 160, "description": "浪涌保护器"}
+  },
+
+  "port_layouts": {
+    "panel": {
+      "out": [{"rel_x": 0.5, "rel_y": 1.0}],
+      "in": [{"rel_x": 0.5, "rel_y": 0.0}]
+    },
+    "circuit": {
+      "in": [{"rel_x": 0.5, "rel_y": 0.0}],
+      "out": [{"rel_x": 0.5, "rel_y": 1.0}]
+    },
+    "reference": {
+      "in": [{"rel_x": 0.5, "rel_y": 0.0}],
+      "out": [{"rel_x": 0.5, "rel_y": 1.0}]
+    }
+  }
+}

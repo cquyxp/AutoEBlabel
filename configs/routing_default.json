@@ -1,0 +1,7 @@
+{
+  "route_style": "orthogonal",
+  "line_spacing": 10,
+  "enable_obstacle_avoidance": true,
+  "obstacle_margin": 5,
+  "max_avoidance_attempts": 5
+}

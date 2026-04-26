@@ -1,0 +1,39 @@
+{
+  "id": "AP-1",
+  "type": "panel",
+  "incomer": {
+    "rating": 250
+  },
+  "children": [
+    {
+      "id": "F-AL-1",
+      "type": "feeder",
+      "target_panel": "AL-1",
+      "design_capacity_kw": 30.0,
+      "capacity_mode": "max",
+      "reserve_factor": 1.15,
+      "description": "供 AL-1"
+    },
+    {
+      "id": "F-ALE-1",
+      "type": "feeder",
+      "target_panel": "ALE-1",
+      "design_capacity_kw": 10.0,
+      "capacity_mode": "calculated",
+      "description": "供 ALE-1"
+    },
+    {
+      "id": "S1",
+      "type": "spare",
+      "design_capacity_kw": 5.0,
+      "phase": "L1",
+      "description": "备用回路1"
+    }
+  ],
+  "_calculated": {
+    "incomer_breaker": "NSX100N/100A",
+    "incomer_cable": "YJV-5×50",
+    "total_load_kw": 39.4,
+    "incomer_current_a": 66.52
+  }
+}

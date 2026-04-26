@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "description": "工程规则库",
+  "rules": [
+    {
+      "id": "non_fire_cutoff",
+      "name": "非消防负荷切断",
+      "description": "非消防回路应设置分励脱扣，火灾时自动切断",
+      "match_tags": ["非消防"],
+      "actions": ["提示_需设置分励脱扣"]
+    },
+    {
+      "id": "fire_circuit_refractory",
+      "name": "消防回路电缆",
+      "description": "消防负荷应采用耐火电缆",
+      "match_tags": ["消防"],
+      "actions": ["提示_建议采用NH-YJV耐火电缆"]
+    }
+  ]
+}

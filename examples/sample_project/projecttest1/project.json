@@ -1,0 +1,10 @@
+{
+  "project_name": "123123",
+  "version": "1.0",
+  "systems": [
+    {
+      "id": "AL1",
+      "file": "systems/panel_AL1.json"
+    }
+  ]
+}

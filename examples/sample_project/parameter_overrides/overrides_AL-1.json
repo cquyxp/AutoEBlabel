@@ -1,0 +1,11 @@
+{
+  "version": "4.0",
+  "panel_id": "AL-1",
+  "overrides": {
+    "C1": {
+      "demand_factor": 0.8,
+      "power_factor": 0.9
+    }
+  },
+  "auto_clean": true
+}

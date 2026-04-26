@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "description": "其他元件库",
+  "categories": {
+    "浪涌保护器": {
+      "SPD-20kA": {
+        "model": "SPD-20kA",
+        "description": "浪涌保护器20kA"
+      },
+      "SPD-40kA": {
+        "model": "SPD-40kA",
+        "description": "浪涌保护器40kA"
+      }
+    },
+    "电度表": {
+      "DDS666-10(40)A": {
+        "model": "DDS666-10(40)A",
+        "description": "单相电表10(40)A"
+      }
+    }
+  }
+}

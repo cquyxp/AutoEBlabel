@@ -1,0 +1,28 @@
+{
+  "project_name": "示例办公楼电气系统",
+  "version": "2.0",
+  "default_layout_config": "configs/layout_default.json",
+  "default_fm_config": "configs/fm_default.json",
+  "default_calc_config": "configs/calc_default.json",
+  "default_routing_config": "configs/routing_default.json",
+  "systems": [
+    {
+      "id": "AP-1",
+      "system_id": "DEFAULT",
+      "file": "systems/panel_AP-1.json",
+      "description": "中间配电箱（普通照明插座系统）"
+    },
+    {
+      "id": "AL-1",
+      "system_id": "DEFAULT",
+      "file": "systems/panel_AL-1.json",
+      "description": "末端配电箱（一层）"
+    },
+    {
+      "id": "ALE-1",
+      "system_id": "DEFAULT",
+      "file": "systems/panel_ALE-1.json",
+      "description": "末端配电箱（应急照明）"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "description": "回路分类库（可扩展）",
+  "categories": {
+    "照明": {
+      "normal": {
+        "id": "lighting_normal",
+        "name": "普通照明",
+        "demand_factor_default": 0.8,
+        "power_factor_default": 0.9,
+        "voltage": 220,
+        "phase": "L",
+        "max_voltage_drop": 3.0,
+        "default_load": 1.0,
+        "description": "普通照明回路"
+      },
+      "emergency": {
+        "id": "lighting_emergency",
+        "name": "应急照明",
+        "demand_factor_default": 1.0,
+        "power_factor_default": 0.9,
+        "voltage": 220,
+        "phase": "L",
+        "max_voltage_drop": 3.0,
+        "tags": ["消防"],
+        "default_load": 1.0,
+        "description": "应急照明回路，消防负荷，火灾时不切断"
+      }
+    },
+    "插座": {
+      "normal": {
+        "id": "socket_normal",
+        "name": "普通插座",
+        "demand_factor_default": 0.6,
+        "power_factor_default": 0.85,
+        "voltage": 220,
+        "phase": "L",
+        "max_voltage_drop": 5.0,
+        "default_load": 2.0,
+        "tags": ["非消防"],
+        "description": "普通插座回路，非消防负荷"
+      },
+      "fire": {
+        "id": "socket_fire",
+        "name": "消防插座",
+        "demand_factor_default": 0.9,
+        "power_factor_default": 0.85,
+        "voltage": 220,
+        "phase": "L",
+        "max_voltage_drop": 5.0,
+        "default_load": 2.0,
+        "tags": ["消防"],
+        "description": "消防插座回路，火灾时不切断"
+      }
+    },
+    "电力": {
+      "normal": {
+        "id": "power_normal",
+        "name": "普通电力",
+        "demand_factor_default": 0.9,
+        "power_factor_default": 0.8,
+        "voltage": 380,
+        "phase": "3P",
+        "max_voltage_drop": 5.0,
+        "default_load": 5.0,
+        "tags": ["非消防"],
+        "description": "普通电力回路，非消防负荷"
+      },
+      "fire": {
+        "id": "power_fire",
+        "name": "消防电力",
+        "demand_factor_default": 1.0,
+        "power_factor_default": 0.8,
+        "voltage": 380,
+        "phase": "3P",
+        "max_voltage_drop": 5.0,
+        "default_load": 5.0,
+        "tags": ["消防"],
+        "description": "消防电力回路，火灾时不切断"
+      }
+    },
+    "备用": {
+      "spare": {
+        "id": "spare",
+        "name": "备用",
+        "demand_factor_default": 0.0,
+        "power_factor_default": 0.9,
+        "voltage": 220,
+        "phase": "L",
+        "max_voltage_drop": 5.0,
+        "default_load": 0.0,
+        "exclude_from_total": true,
+        "description": "备用回路，不计入总负荷"
+      }
+    }
+  }
+}

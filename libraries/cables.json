@@ -1,0 +1,108 @@
+{
+  "version": "1.0",
+  "description": "电缆选型库",
+  "categories": {
+    "塑料绝缘": {
+      "BV": {
+        "BV-3×2.5": {
+          "model": "BV-3×2.5",
+          "section": 2.5,
+          "cores": 3,
+          "ampacity": 24,
+          "r_20": 7.41,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，3×2.5",
+          "tags": ["常用", "照明"]
+        },
+        "BV-3×4": {
+          "model": "BV-3×4",
+          "section": 4,
+          "cores": 3,
+          "ampacity": 32,
+          "r_20": 4.61,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，3×4",
+          "tags": ["常用", "插座"]
+        },
+        "BV-3×6": {
+          "model": "BV-3×6",
+          "section": 6,
+          "cores": 3,
+          "ampacity": 42,
+          "r_20": 3.08,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，3×6"
+        },
+        "BV-3×10": {
+          "model": "BV-3×10",
+          "section": 10,
+          "cores": 3,
+          "ampacity": 59,
+          "r_20": 1.83,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，3×10"
+        },
+        "BV-5×16": {
+          "model": "BV-5×16",
+          "section": 16,
+          "cores": 5,
+          "ampacity": 80,
+          "r_20": 1.15,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，5×16"
+        },
+        "BV-5×25": {
+          "model": "BV-5×25",
+          "section": 25,
+          "cores": 5,
+          "ampacity": 105,
+          "r_20": 0.727,
+          "x": 0.08,
+          "description": "BV铜芯聚氯乙烯绝缘，5×25"
+        }
+      }
+    },
+    "交联聚乙烯": {
+      "YJV": {
+        "YJV-5×16": {
+          "model": "YJV-5×16",
+          "section": 16,
+          "cores": 5,
+          "ampacity": 95,
+          "r_20": 1.15,
+          "x": 0.08,
+          "description": "YJV交联聚乙烯绝缘，5×16",
+          "tags": ["常用", "进线"]
+        },
+        "YJV-5×25": {
+          "model": "YJV-5×25",
+          "section": 25,
+          "cores": 5,
+          "ampacity": 130,
+          "r_20": 0.727,
+          "x": 0.08,
+          "description": "YJV交联聚乙烯绝缘，5×25",
+          "tags": ["常用", "进线"]
+        },
+        "YJV-5×35": {
+          "model": "YJV-5×35",
+          "section": 35,
+          "cores": 5,
+          "ampacity": 155,
+          "r_20": 0.524,
+          "x": 0.08,
+          "description": "YJV交联聚乙烯绝缘，5×35"
+        },
+        "YJV-5×50": {
+          "model": "YJV-5×50",
+          "section": 50,
+          "cores": 5,
+          "ampacity": 185,
+          "r_20": 0.387,
+          "x": 0.08,
+          "description": "YJV交联聚乙烯绝缘，5×50"
+        }
+      }
+    }
+  }
+}

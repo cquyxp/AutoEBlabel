@@ -1,0 +1,116 @@
+{
+  "version": "1.0",
+  "description": "断路器选型库",
+  "categories": {
+    "微型断路器": {
+      "C系列": {
+        "C6": {
+          "model": "C6",
+          "In": 6,
+          "Icu": 6,
+          "Iop": 5,
+          "description": "C型脱扣曲线，额定电流6A，分断能力6kA",
+          "tags": ["常用", "照明", "C型"]
+        },
+        "C10": {
+          "model": "C10",
+          "In": 10,
+          "Icu": 6,
+          "Iop": 8,
+          "description": "C型脱扣曲线，额定电流10A，分断能力6kA",
+          "tags": ["常用"]
+        },
+        "C16": {
+          "model": "C16",
+          "In": 16,
+          "Icu": 6,
+          "Iop": 13,
+          "description": "C型脱扣曲线，额定电流16A，分断能力6kA",
+          "tags": ["常用"]
+        },
+        "C20": {
+          "model": "C20",
+          "In": 20,
+          "Icu": 6,
+          "Iop": 16,
+          "description": "C型脱扣曲线，额定电流20A，分断能力6kA",
+          "tags": ["常用"]
+        },
+        "C25": {
+          "model": "C25",
+          "In": 25,
+          "Icu": 6,
+          "Iop": 20,
+          "description": "C型脱扣曲线，额定电流25A，分断能力6kA",
+          "tags": ["常用"]
+        },
+        "C32": {
+          "model": "C32",
+          "In": 32,
+          "Icu": 6,
+          "Iop": 26,
+          "description": "C型脱扣曲线，额定电流32A，分断能力6kA",
+          "tags": ["常用", "插座"]
+        },
+        "C40": {
+          "model": "C40",
+          "In": 40,
+          "Icu": 6,
+          "Iop": 32,
+          "description": "C型脱扣曲线，额定电流40A，分断能力6kA"
+        },
+        "C50": {
+          "model": "C50",
+          "In": 50,
+          "Icu": 6,
+          "Iop": 40,
+          "description": "C型脱扣曲线，额定电流50A，分断能力6kA"
+        },
+        "C63": {
+          "model": "C63",
+          "In": 63,
+          "Icu": 6,
+          "Iop": 50,
+          "description": "C型脱扣曲线，额定电流63A，分断能力6kA"
+        }
+      }
+    },
+    "塑壳断路器": {
+      "NSX系列": {
+        "NSX100N/63A": {
+          "model": "NSX100N/63A",
+          "In": 63,
+          "Icu": 36,
+          "Iop": 50,
+          "description": "NSX100N，63A，36kA分断",
+          "tags": ["常用", "进线"]
+        },
+        "NSX100N/80A": {
+          "model": "NSX100N/80A",
+          "In": 80,
+          "Icu": 36,
+          "Iop": 64,
+          "description": "NSX100N，80A，36kA分断",
+          "tags": ["常用"]
+        },
+        "NSX100N/100A": {
+          "model": "NSX100N/100A",
+          "In": 100,
+          "Icu": 36,
+          "Iop": 80,
+          "description": "NSX100N，100A，36kA分断",
+          "tags": ["常用"]
+        }
+      }
+    },
+    "双电源转换开关": {
+      "CDQ3系列": {
+        "CDQ3-63A/4P": {
+          "model": "CDQ3-63A/4P",
+          "In": 63,
+          "description": "德力西双电源4P"
+        }
+      }
+    }
+  }
+}

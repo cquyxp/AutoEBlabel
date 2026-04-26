@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Test
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+tests/.tmp/
+.test-tmp/
+.test-good/
+.test-run/
+
+# Output
+examples/sample_project/output/
+examples/**/output/
+tmp/
+*.dxf
+*.xlsx
+*.json.bak
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Claude Code
+.claude/
+tests/.tmp/

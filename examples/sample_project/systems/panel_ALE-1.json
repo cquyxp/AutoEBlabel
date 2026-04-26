@@ -1,0 +1,33 @@
+{
+  "id": "ALE-1",
+  "type": "panel",
+  "incomer": {
+    "type": "breaker",
+    "rating": 63,
+    "model": "NSX63"
+  },
+  "children": [
+    {
+      "id": "E1",
+      "type": "circuit",
+      "design_load_kw": 3.0,
+      "category": "lighting",
+      "phase": "L1",
+      "description": "应急照明1"
+    },
+    {
+      "id": "E2",
+      "type": "circuit",
+      "design_load_kw": 2.5,
+      "category": "lighting",
+      "phase": "L2",
+      "description": "应急照明2"
+    }
+  ],
+  "_calculated": {
+    "incomer_breaker": "C10",
+    "incomer_cable": "YJV-5×50",
+    "total_load_kw": 4.4,
+    "incomer_current_a": 7.43
+  }
+}
